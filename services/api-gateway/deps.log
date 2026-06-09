@@ -1,0 +1,17 @@
+Found "D:\e-commerce-microservices-master\api-gateway\.mvn\wrapper\maven-wrapper.jar"
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< com.rainbowforest:api-gateway >--------------------
+[INFO] Building api-gateway 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- dependency:3.6.1:tree (default-cli) @ api-gateway ---
+[INFO] com.rainbowforest:api-gateway:jar:0.0.1-SNAPSHOT
+[INFO] \- org.springframework.boot:spring-boot-starter-data-redis-reactive:jar:3.3.4:compile
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.154 s
+[INFO] Finished at: 2026-06-08T15:18:32+07:00
+[INFO] ------------------------------------------------------------------------
